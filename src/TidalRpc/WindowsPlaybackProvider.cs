@@ -17,8 +17,8 @@ public sealed class WindowsPlaybackProvider : IPlaybackProvider
     public static bool IsTidal(string id) => id.Equals("TIDAL.exe", StringComparison.OrdinalIgnoreCase)
         || id.Equals("com.squirrel.TIDAL.TIDAL", StringComparison.OrdinalIgnoreCase)
         || id.Equals("TIDAL", StringComparison.OrdinalIgnoreCase)
-        || id.StartsWith("TIDALMusicAS.TIDAL_", StringComparison.OrdinalIgnoreCase)
-        || id.StartsWith("TIDALMusicAS.TIDAL!", StringComparison.OrdinalIgnoreCase);
+        // Microsoft Store version: package family name, then the app ID.
+        || id.StartsWith("WiMPMusic.27241E05630EA_kn85bz84x7te4!", StringComparison.OrdinalIgnoreCase);
 
     public async Task StartAsync()
     {
