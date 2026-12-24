@@ -5,7 +5,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>Resources/App.ico</ApplicationIcon>
-    <Version>0.2.1</Version>
+    <Version>0.2.3</Version>
     <AssemblyName>TidalRPC</AssemblyName>
     <RootNamespace>TidalRpc</RootNamespace>
     <Product>TIDAL RPC</Product>
